@@ -14,3 +14,9 @@ zig-cache/
 *.exe
 .DS_Store
 question_history.json
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
